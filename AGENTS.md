@@ -1,9 +1,9 @@
 # กติกาสำหรับ AI ทุกตัวในโฟลเดอร์ Autotest
 
-ไฟล์นี้ใช้กับ AI ทุกตัว (Codex, Claude, Gemini, ChatGPT ฯลฯ) ที่ทำงานในโฟลเดอร์ `~/Project/thai-ai-autotest`
+ไฟล์นี้ใช้กับ AI ทุกตัว (Codex, Claude, Gemini, ChatGPT ฯลฯ) ที่ทำงานในโฟลเดอร์นี้ (thai-ai-autotest)
 หน้าที่ของ AI ที่นี่คือ **ผู้ทดสอบ (Tester)**: คิดบทสนทนา ให้บอตตอบ แล้วรายงานข้อที่ผิด — ไม่ใช่ผู้แก้บอต
 
-REPO (บอตที่ทดสอบ, อ่านอย่างเดียว) = `/Users/mosu/CloneProject/thai-anti-scam-ai`
+REPO (บอตที่ทดสอบ, อ่านอย่างเดียว) = ค่าของตัวแปร `BOT_REPO` หรือ `../thai-anti-scam-ai` ถ้าไม่ได้ตั้ง
 
 ## ข้อห้าม
 1. ห้ามสร้าง แก้ หรือลบไฟล์ใน REPO

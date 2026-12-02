@@ -9,8 +9,9 @@ cd "$(dirname "$0")"
 AI="${1:?ระบุชื่อ AI เช่น codex หรือ claude}"
 ROUNDS="${2:-1}"
 HERE="$(pwd)"
-REPO="/Users/mosu/CloneProject/thai-anti-scam-ai"
+REPO="$(cd "${BOT_REPO:-../thai-anti-scam-ai}" && pwd)"
 PROMPT="ชื่อของคุณในงานนี้คือ ${AI}
+REPO = ${REPO}
 $(cat ai-tester-prompt.md)"
 
 for ((i = 1; i <= ROUNDS; i++)); do

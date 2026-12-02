@@ -1,7 +1,25 @@
 # Thai AI Autotest — Workflow
 
-เครื่องมือทดสอบนอก Repository สำหรับ `~/CloneProject/thai-anti-scam-ai`
+เครื่องมือทดสอบอัตโนมัติ (นอก Repository) สำหรับบอต [`thai-anti-scam-ai`](https://github.com/siwakon8285/thai-anti-scam-ai.git)
+*Automated test harness for a rule-based Thai chatbot: AI-generated conversations → mismatch reports → human review.*
 ทุกเครื่องมือใช้ Python Standard Library, อ่าน Repository อย่างเดียว และไม่ใช้ Git
+
+## เริ่มใช้งาน (Setup)
+
+ต้องมีแค่ Python 3 (Standard Library ล้วน ไม่ต้อง `pip install`) และ Repository ของบอต
+
+```bash
+git clone <url-ของ-thai-anti-scam-ai>
+git clone <url-ของ-repo-นี้> thai-ai-autotest
+cd thai-ai-autotest
+export BOT_REPO=../thai-anti-scam-ai     # ค่าเริ่มต้นของ run_ai.sh ถ้าไม่ได้ตั้ง
+
+# ทดลองรันสั้น ๆ
+python3 -B autochat.py $BOT_REPO ./autochat-try --conversations 5 --seed 1
+```
+
+ผลลัพธ์จากการรัน (`reports-*`, `autochat-*`, `*-summary.md`, `findings-*`, `review*`, `approved-*`) ไม่เก็บใน Git (ดู `.gitignore`) — รันใหม่ในเครื่องตัวเอง
+ไฟล์บทสนทนา `conversations-*.json` เก็บใน Git เป็นชุดทดสอบ
 
 ## ภาพรวม
 
@@ -27,12 +45,11 @@
 ## คำสั่ง
 
 ```bash
-cd ~/Project/thai-ai-autotest
-REPO=~/CloneProject/thai-anti-scam-ai
+REPO=${BOT_REPO:-../thai-anti-scam-ai}
 
 # 1–3 หาปัญหา (เลือก)
 python3 -B autochat.py $REPO ./autochat-s3 --conversations 100 --seed 3
-codex exec -C ~/Project/thai-ai-autotest --skip-git-repo-check -s workspace-write - < codex-prompt.md
+codex exec -C . --skip-git-repo-check -s workspace-write - < codex-prompt.md
 
 # 4 รวม (ระบุโฟลเดอร์ทีละชื่อ เฉพาะที่ใช้ Engine เดียวกัน; ใช้ชื่อใบตรวจใหม่ทุกครั้ง)
 #   --carry ดึงผลที่เคยตรวจไว้ ไม่ต้องตรวจข้อเดิมซ้ำ
@@ -43,7 +60,7 @@ python3 -B review_cli.py review-3.json --list
 python3 -B review_cli.py review-3.json --group elongation
 
 # 7 วัดผลจริง (เจ้าของโครงการรันเอง ห้ามส่งไฟล์ข้อมูลให้ AI)
-python3 -B eval_real.py $REPO ~/thai-ai-heldout/real-v1.csv
+python3 -B eval_real.py $REPO <ไฟล์-held-out-นอก-repo>.csv
 
 # 8 ตรวจซ้ำหลังแก้กฎ (seed เดิม ชื่อโฟลเดอร์ใหม่)
 python3 -B autochat.py $REPO ./autochat-s1-after --conversations 100 --seed 1

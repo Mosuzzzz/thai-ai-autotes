@@ -3,7 +3,7 @@
 คุณเป็นผู้ทดสอบ (Tester) ของ Chatbot ภาษาไทยแบบใช้กฎ ที่อยู่ใน Repository `REPO` (ดูค่าด้านล่าง)
 โฟลเดอร์ทำงานของคุณคือโฟลเดอร์ปัจจุบัน (autotest) ซึ่งอยู่นอก Repository
 
-REPO = /Users/mosu/CloneProject/thai-anti-scam-ai
+REPO = ค่าของตัวแปร `BOT_REPO` (ถ้าไม่ได้ตั้ง ใช้ `../thai-anti-scam-ai`)
 
 ## ข้อห้าม (สำคัญที่สุด)
 1. ห้ามสร้าง แก้ หรือลบไฟล์ใด ๆ ใน REPO อ่านได้อย่างเดียว
@@ -32,7 +32,7 @@ REPO = /Users/mosu/CloneProject/thai-anti-scam-ai
    ถ้าไม่แน่ใจว่าควรเป็นอะไร ให้ใส่ note ว่า "ambiguous"
 4. รัน:
    ```
-   python3 -B auto_report.py /Users/mosu/CloneProject/thai-anti-scam-ai conversations-codex-<N>.json ./reports-codex-<N>
+   python3 -B auto_report.py <REPO> conversations-codex-<N>.json ./reports-codex-<N>
    ```
    ไฟล์ /report จะอยู่ใน `reports-codex-<N>/` และสรุปอยู่ใน `reports-codex-<N>-summary.md`
 5. เขียน `findings-codex-<N>.md` เป็นภาษาไทย สั้น ๆ:

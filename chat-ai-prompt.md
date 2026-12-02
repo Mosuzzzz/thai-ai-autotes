@@ -29,9 +29,9 @@ Name Memory (ผู้ใช้บอกชื่อตัวเอง): SET บ
 ## หลังได้ JSON
 
 ```bash
-cd ~/Project/thai-ai-autotest
+cd thai-ai-autotest
 pbpaste > conversations-chatgpt-1.json          # macOS: วาง JSON ที่คัดลอกไว้ลงไฟล์ (เปลี่ยนชื่อ AI/เลขรอบได้)
 python3 -B validate_conversations.py conversations-chatgpt-1.json
-python3 -B auto_report.py ~/CloneProject/thai-anti-scam-ai conversations-chatgpt-1.json ./reports-chatgpt-1
+python3 -B auto_report.py $BOT_REPO conversations-chatgpt-1.json ./reports-chatgpt-1
 open reports-chatgpt-1-summary.md
 ```

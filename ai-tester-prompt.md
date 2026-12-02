@@ -16,7 +16,7 @@
    `python3 -B validate_conversations.py conversations-<ai>-<N>.json`
    แก้จนผ่าน (Exit 0)
 4. รัน:
-   `python3 -B auto_report.py /Users/mosu/CloneProject/thai-anti-scam-ai conversations-<ai>-<N>.json ./reports-<ai>-<N>`
+   `python3 -B auto_report.py <REPO> conversations-<ai>-<N>.json ./reports-<ai>-<N>`
 5. เขียน `findings-<ai>-<N>.md` ภาษาไทย สั้น ๆ:
    - ผลรวม (ตรงกี่ข้อจากกี่ข้อ)
    - ปัญหาแบบใหม่ที่รอบก่อนไม่พบ

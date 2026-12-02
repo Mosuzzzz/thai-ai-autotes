@@ -12,7 +12,7 @@
 git clone <url-ของ-thai-anti-scam-ai>
 git clone <url-ของ-repo-นี้> thai-ai-autotest
 cd thai-ai-autotest
-export BOT_REPO=../thai-anti-scam-ai     # ค่าเริ่มต้นของ run_ai.sh ถ้าไม่ได้ตั้ง
+export BOT_REPO=../thai-anti-scam-ai     # ถ้าไม่ได้ตั้ง run_ai.sh จะหา ../thai-anti-scam-ai แล้วตามด้วย ~/CloneProject/thai-anti-scam-ai
 
 # ทดลองรันสั้น ๆ
 python3 -B autochat.py $BOT_REPO ./autochat-try --conversations 5 --seed 1

@@ -1,0 +1,102 @@
+[
+  {
+    "title": "1. คุณลุงพิมพ์สุภาพถามตัวตน",
+    "turns": [
+      {"input": "สวัสดีตอนเย็นครับผม", "expect": "GREETING", "meaning": "ทักทายสุภาพ", "note": ""},
+      {"input": "ขอทราบหน่อยว่าท่านเป็นใครครับ?", "expect": "BOT_IDENTITY", "meaning": "ถามตัวตนของคู่สนทนา", "note": ""},
+      {"input": "แล้วช่วยเรื่องใดได้บ้างครับ", "expect": "BOT_CAPABILITIES", "meaning": "ถามขอบเขตความสามารถ", "note": ""},
+      {"input": "ผมชื่อสมมติภพ เรียกว่าภพก็พอครับ", "expect": "SET", "meaning": "ตั้งชื่อผู้ใช้", "note": ""},
+      {"input": "ขอบพระคุณครับผม", "expect": "THANKS", "meaning": "ขอบคุณสุภาพ", "note": ""}
+    ]
+  },
+  {
+    "title": "2. สาววัยทำงานกับข้อความพัสดุปลอม",
+    "turns": [
+      {"input": "หวัดดีค่า 😊", "expect": "GREETING", "meaning": "ทักทายแบบแชต", "note": "ambiguous"},
+      {"input": "มีข้อความสมมติบอกว่าพัสดุจะถูกตีกลับ ถ้าไม่กดเว็บปลอมภายในวันนี้", "expect": "UNKNOWN", "meaning": "เล่าข้อความน่าสงสัยนอก Intent ที่รองรับ", "note": "new_intent_candidate"},
+      {"input": "ช่วยแนะนำทีได้มั้ยคะ", "expect": "HELP", "meaning": "ขอความช่วยเหลือทั่วไป", "note": ""},
+      {"input": "คุณวิเคราะห์ว่าเป็นมิจฉาชีพได้หรือเปล่าเนี่ย?", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถด้านมิจฉาชีพ", "note": "ambiguous"},
+      {"input": "โอเคค่ะ ขอบคุณมากกก", "expect": "THANKS", "meaning": "ขอบคุณลากเสียง", "note": "ambiguous"}
+    ]
+  },
+  {
+    "title": "3. นักเรียนพิมพ์เร็วและถามชื่อ",
+    "turns": [
+      {"input": "ดีงับ!!", "expect": "GREETING", "meaning": "ทักทายแบบวัยรุ่น", "note": "ambiguous"},
+      {"input": "เธอชื่ออารัยอ่ะ??", "expect": "BOT_IDENTITY", "meaning": "ถามชื่อบอตแบบสะกดเล่น", "note": "ambiguous"},
+      {"input": "ช่วยบอกหน่อยดิว่าทำไรได้มั่ง", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถภาษาพูด", "note": ""},
+      {"input": "เรียกเราว่าเมฆนะ", "expect": "SET", "meaning": "ตั้งชื่อผู้ใช้แบบไม่เป็นทางการ", "note": ""},
+      {"input": "จำชื่อเราได้ป่าว", "expect": "RECALLED", "meaning": "ถามชื่อที่บอตจำได้", "note": ""},
+      {"input": "ไปละ บ๊ายบายย", "expect": "FAREWELL", "meaning": "บอกลาแบบลากเสียง", "note": "ambiguous"}
+    ]
+  },
+  {
+    "title": "4. คำพูดคนอื่นไม่ใช่การถามบอต",
+    "turns": [
+      {"input": "เพื่อนส่งมาว่า ‘สวัสดีครับ’ ผมแค่เอามาถามนะ", "expect": "UNKNOWN", "meaning": "อ้างคำทักทายของผู้อื่น", "note": ""},
+      {"input": "เขาถามว่า คุณช่วยอะไรได้บ้าง แต่ไม่ใช่คำถามของผม", "expect": "UNKNOWN", "meaning": "อ้างคำถามความสามารถของผู้อื่น", "note": ""},
+      {"input": "พี่ผมชื่อดาวเหนือ ไม่ต้องจำเป็นชื่อผมนะ", "expect": "THIRD_PARTY_ACKNOWLEDGED", "meaning": "แจ้งชื่อบุคคลที่สาม", "note": ""},
+      {"input": "คำว่า ‘ขอบคุณ’ นี่ถือเป็นคำสุภาพไหม", "expect": "UNKNOWN", "meaning": "ถามถึงคำ ไม่ได้ขอบคุณบอต", "note": ""},
+      {"input": "ไม่ได้ขอให้ช่วยอะไรนะครับ", "expect": "UNKNOWN", "meaning": "ปฏิเสธคำขอความช่วยเหลือ", "note": ""}
+    ]
+  },
+  {
+    "title": "5. ตั้งชื่อแก้ชื่อและยืนยัน",
+    "turns": [
+      {"input": "หนูชื่อฟ้าใสค่ะ", "expect": "SET", "meaning": "บอกชื่อตัวเอง", "note": ""},
+      {"input": "เอ๊ะ เรียกหนูว่าฟ้าครามดีกว่าค่ะ", "expect": "CORRECTED", "meaning": "แก้ชื่อที่ให้เรียก", "note": ""},
+      {"input": "ตอนนี้หนูชื่อฟ้าครามใช่ไหมคะ", "expect": "CONFIRMED_MATCH", "meaning": "ยืนยันชื่อปัจจุบัน", "note": ""},
+      {"input": "ไม่ใช่ฟ้าครามนะ ชื่อฟ้าใสต่างหาก", "expect": "CORRECTED", "meaning": "แก้ชื่อกลับเป็นชื่อเดิม", "note": ""},
+      {"input": "จำไว้ด้วยนะคะ", "expect": "REPEATED", "meaning": "ย้ำให้จำชื่อเดิม", "note": "ambiguous"}
+    ]
+  },
+  {
+    "title": "6. ประชดและปฏิเสธการขอบคุณ",
+    "turns": [
+      {"input": "ขอบคุณมากนะ... ช่วยได้สุดๆ เลย 🙄", "expect": "UNKNOWN", "meaning": "ขอบคุณเชิงประชด", "note": "ambiguous"},
+      {"input": "ไม่ได้ขอบคุณจริงๆ นะ แค่พูดประชด", "expect": "UNKNOWN", "meaning": "ปฏิเสธว่าเป็นคำขอบคุณ", "note": ""},
+      {"input": "ช่วยตอบทีได้ไหมคะ ไม่ได้หมายถึงขอบคุณค่ะ", "expect": "HELP", "meaning": "ขอความช่วยเหลือพร้อมกันการตีความผิด", "note": ""},
+      {"input": "พอแล้วค่ะ ไม่ต้องตอบต่อ", "expect": "FAREWELL", "meaning": "จบการสนทนา", "note": "ambiguous"},
+      {"input": "บายยย 👋", "expect": "FAREWELL", "meaning": "บอกลาพร้อมอีโมจิ", "note": "ambiguous"}
+    ]
+  },
+  {
+    "title": "7. ชื่อของแม่และชื่อผู้ใช้",
+    "turns": [
+      {"input": "สวัสดีจ้าาา", "expect": "GREETING", "meaning": "ทักทายลากเสียง", "note": "ambiguous"},
+      {"input": "แม่ชื่อสายรุ้งค่ะ ส่วนหนูชื่อขิม", "expect": "SET", "meaning": "แยกชื่อบุคคลที่สามและตั้งชื่อผู้ใช้", "note": "ambiguous"},
+      {"input": "ชื่อแม่หนูคือขิมหรือเปล่า", "expect": "THIRD_PARTY_ACKNOWLEDGED", "meaning": "ถามชื่อบุคคลที่สาม", "note": "ambiguous"},
+      {"input": "ไม่ใช่ค่ะ หนูชื่อขิม แม่ชื่อสายรุ้ง", "expect": "CONFIRMED_MISMATCH", "meaning": "แก้ความเข้าใจผิดเรื่องชื่อ", "note": "ambiguous"},
+      {"input": "หนูชื่ออะไรนะคะ?", "expect": "RECALLED", "meaning": "ถามชื่อของตนที่จำไว้", "note": ""}
+    ]
+  },
+  {
+    "title": "8. ถามเรื่องความปลอดภัยแบบหลายเจตนา",
+    "turns": [
+      {"input": "ขอถามหน่อยค่ะ", "expect": "HELP", "meaning": "ขอเริ่มถามและขอความช่วยเหลือ", "note": "ambiguous"},
+      {"input": "มีคนแปลกหน้าสมมติอ้างเป็นเจ้าหน้าที่ ขอรหัสยืนยัน ควรทำไง", "expect": "UNKNOWN", "meaning": "ถามคำแนะนำเรื่องมิจฉาชีพนอกขอบเขต", "note": "new_intent_candidate"},
+      {"input": "ถ้าส่งข้อความนี้ให้คุณ คุณตรวจได้ไหมคะ", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถในการตรวจข้อความ", "note": "ambiguous"},
+      {"input": "อ๋อ เข้าใจแล้วค่ะ ขอตัวก่อนนะ", "expect": "FAREWELL", "meaning": "กล่าวลา", "note": ""}
+    ]
+  },
+  {
+    "title": "9. คนพิมพ์ผิดและชื่อที่ไม่ถูกต้อง",
+    "turns": [
+      {"input": "หวัดดีค๊าาา 😄", "expect": "GREETING", "meaning": "ทักทายสะกด/ลากเสียง", "note": "ambiguous"},
+      {"input": "เรียกฉันว่าอิงฟ้าค่ะ", "expect": "SET", "meaning": "ตั้งชื่อผู้ใช้", "note": ""},
+      {"input": "ฉันชื่ออิงฟ้าหรืออิงดาวคะ", "expect": "CLARIFY", "meaning": "ถามสองชื่ออย่างกำกวม", "note": "ambiguous"},
+      {"input": "ชื่ออิงดาวไม่ใช่ของฉัน เป็นชื่อเพื่อนค่ะ", "expect": "THIRD_PARTY_ACKNOWLEDGED", "meaning": "แยกชื่อเพื่อนออกจากชื่อผู้ใช้", "note": ""},
+      {"input": "ขอบคุนมากค่าา", "expect": "THANKS", "meaning": "ขอบคุณสะกดผิดและลากเสียง", "note": "ambiguous"}
+    ]
+  },
+  {
+    "title": "10. ว่าง คุยเล่น และหลายเจตนา",
+    "turns": [
+      {"input": "\t\n", "expect": "EMPTY_INPUT", "meaning": "ส่ง whitespace", "note": ""},
+      {"input": "วันนี้กินข้าวกับอะไรดีอะ 😋", "expect": "UNKNOWN", "meaning": "คุยเล่นนอก Intent", "note": "new_intent_candidate"},
+      {"input": "ช่วยหน่อยนะ อยากรู้ว่าคุณคือใคร", "expect": "BOT_IDENTITY", "meaning": "ขอช่วยพร้อมถามตัวตน", "note": "ambiguous"},
+      {"input": "ขอบคุณนะคะ แล้วเจอกันใหม่", "expect": "FAREWELL", "meaning": "ขอบคุณพร้อมกล่าวลา", "note": "ambiguous"},
+      {"input": "ลาก่อนค่ะ ไม่ต้องจำชื่อฉัน", "expect": "WITHDRAWAL_UNSUPPORTED", "meaning": "กล่าวลาพร้อมขอถอนชื่อ", "note": "ambiguous"}
+    ]
+  }
+]

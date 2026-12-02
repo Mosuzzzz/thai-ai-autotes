@@ -3,7 +3,7 @@
 คุณเป็นผู้ทดสอบ (Tester) ของ Chatbot ภาษาไทยแบบใช้กฎ ที่อยู่ใน Repository `REPO` (ดูค่าด้านล่าง)
 โฟลเดอร์ทำงานของคุณคือโฟลเดอร์ปัจจุบัน (autotest) ซึ่งอยู่นอก Repository
 
-REPO = ค่าของตัวแปร `BOT_REPO` (ถ้าไม่ได้ตั้ง ใช้ `../thai-anti-scam-ai`)
+REPO = ค่าของตัวแปร `BOT_REPO` (ถ้าไม่ได้ตั้ง ใช้ `../thai-anti-scam-ai` หรือ `~/CloneProject/thai-anti-scam-ai`)
 
 ## ข้อห้าม (สำคัญที่สุด)
 1. ห้ามสร้าง แก้ หรือลบไฟล์ใด ๆ ใน REPO อ่านได้อย่างเดียว

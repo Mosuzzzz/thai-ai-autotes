@@ -9,7 +9,19 @@ cd "$(dirname "$0")"
 AI="${1:?ระบุชื่อ AI เช่น codex หรือ claude}"
 ROUNDS="${2:-1}"
 HERE="$(pwd)"
-REPO="$(cd "${BOT_REPO:-../thai-anti-scam-ai}" && pwd)"
+# ที่อยู่บอต: BOT_REPO → ../thai-anti-scam-ai → ~/CloneProject/thai-anti-scam-ai
+if [[ -z "${BOT_REPO:-}" ]]; then
+  for cand in ../thai-anti-scam-ai "$HOME/CloneProject/thai-anti-scam-ai"; do
+    [[ -d "$cand" ]] && { BOT_REPO="$cand"; break; }
+  done
+  BOT_REPO="${BOT_REPO:-../thai-anti-scam-ai}"
+fi
+BOT_REPO="${BOT_REPO/#\~/$HOME}"   # รองรับ "~/..." ที่อยู่ในเครื่องหมายคำพูด
+REPO="$(cd "$BOT_REPO" 2>/dev/null && pwd)" || {
+  echo "หาโฟลเดอร์บอตไม่เจอ: $BOT_REPO" >&2
+  echo "ตั้งค่าด้วย: export BOT_REPO=/path/to/thai-anti-scam-ai" >&2
+  exit 1
+}
 PROMPT="ชื่อของคุณในงานนี้คือ ${AI}
 REPO = ${REPO}
 $(cat ai-tester-prompt.md)"

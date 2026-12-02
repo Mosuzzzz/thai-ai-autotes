@@ -1,7 +1,21 @@
-# Python / OS
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# ไฟล์ชั่วคราว
+*.log
+*.tmp
+tmp/
 
 # Held-out ของคนจริง — ห้ามเข้า Repo
 *.csv
@@ -9,6 +23,7 @@ heldout/
 
 # ค่าเฉพาะเครื่อง
 .env
+.env.*
 .claude/settings.local.json
 
 # ผลลัพธ์จากการรัน (สร้างใหม่ได้ ไม่เก็บใน Git)

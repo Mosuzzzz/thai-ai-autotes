@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "engine": {
+    "version": "0.1",
+    "source_sha256": "95e78bf8af83ee20487e8a1817b7651c195156a0d34821d287fc5ed1a3f51d8c",
+    "commit": null
+  },
+  "turns": [
+    {
+      "raw_input": "สวัสดี ครับ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ทักทาย มีเว้นวรรค",
+      "user_comment": "[AI-generated] expected=GREETING actual=UNKNOWN"
+    },
+    {
+      "raw_input": "สวัสดีครับ!",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ทักทาย มีเครื่องหมาย",
+      "user_comment": "[AI-generated] expected=GREETING actual=UNKNOWN"
+    },
+    {
+      "raw_input": "คุณชื่ออะไร??",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ถามชื่อ เครื่องหมายซ้ำ",
+      "user_comment": "[AI-generated] expected=BOT_IDENTITY actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ขอบคุณครับ :)",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ขอบคุณ มีอีโมติคอน",
+      "user_comment": "[AI-generated] expected=THANKS actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ขอบคุณครับ🙏",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ขอบคุณ มีอีโมจิ",
+      "user_comment": "[AI-generated] expected=THANKS actual=UNKNOWN"
+    }
+  ],
+  "consent": true
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "engine": {
+    "version": "0.1",
+    "source_sha256": "95e78bf8af83ee20487e8a1817b7651c195156a0d34821d287fc5ed1a3f51d8c",
+    "commit": null
+  },
+  "turns": [
+    {
+      "raw_input": "สวัสดีครับ ขอถามหน่อย",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ทักทายก่อนถาม",
+      "user_comment": "[AI-generated] expected=GREETING actual=UNKNOWN"
+    },
+    {
+      "raw_input": "คุณช่วยตรวจว่าข้อความนี้เป็นมิจฉาชีพไหม",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ถามความสามารถด้านมิจฉาชีพ",
+      "user_comment": "[AI-generated] expected=BOT_CAPABILITIES actual=UNKNOWN note=ambiguous"
+    },
+    {
+      "raw_input": "ช่วยดูให้ทีครับ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ขอความช่วยเหลือทั่วไป",
+      "user_comment": "[AI-generated] expected=HELP actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ขอบคุณครับ เดี๋ยวผมไปก่อน",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ขอบคุณโดยมีคำลาอยู่ด้วย",
+      "user_comment": "[AI-generated] expected=THANKS actual=UNKNOWN"
+    }
+  ],
+  "consent": true
+}

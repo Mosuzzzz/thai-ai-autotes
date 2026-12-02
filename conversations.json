@@ -1,0 +1,80 @@
+[
+  {
+    "title": "1. ทักทายแบบลากเสียง (จากที่ผู้ใช้ลองเอง)",
+    "turns": [
+      {"input": "สวัสดีครับ", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "สวัสดีครับบบบบ", "expect": "GREETING", "meaning": "ทักทาย ลากเสียง"},
+      {"input": "สวัสดีครับบ", "expect": "GREETING", "meaning": "ทักทาย ลากเสียง"},
+      {"input": "สวัสดีคร้าบบบ", "expect": "GREETING", "meaning": "ทักทาย ลากเสียง"},
+      {"input": "สวัสดีคร้าบ", "expect": "GREETING", "meaning": "ทักทาย ลากเสียง"}
+    ]
+  },
+  {
+    "title": "2. วัยรุ่นคุยสั้น ๆ",
+    "turns": [
+      {"input": "หวัดดีจ้า", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "ชื่อไร", "expect": "BOT_IDENTITY", "meaning": "ถามชื่อบอต"},
+      {"input": "ทำไรได้มั่ง", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถ"},
+      {"input": "โอเค ขอบใจจ้า", "expect": "THANKS", "meaning": "ขอบคุณ"},
+      {"input": "บาย", "expect": "FAREWELL", "meaning": "บอกลา"}
+    ]
+  },
+  {
+    "title": "3. ผู้ใช้สุภาพ ผู้หญิง",
+    "turns": [
+      {"input": "สวัสดีค่ะ", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "คุณชื่ออะไรคะ", "expect": "BOT_IDENTITY", "meaning": "ถามชื่อบอต"},
+      {"input": "ช่วยอะไรได้บ้างคะ", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถ"},
+      {"input": "ขอบคุณค่ะ", "expect": "THANKS", "meaning": "ขอบคุณ"},
+      {"input": "ไปก่อนนะคะ", "expect": "FAREWELL", "meaning": "บอกลา"}
+    ]
+  },
+  {
+    "title": "4. จำชื่อผู้ใช้",
+    "turns": [
+      {"input": "หวัดดีครับ", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "ผมชื่อเมฆครับ", "expect": "SET", "meaning": "บอกชื่อตัวเอง"},
+      {"input": "ผมชื่ออะไรนะ", "expect": "RECALLED", "meaning": "ถามชื่อที่บอกไว้"},
+      {"input": "จำได้ด้วยหรอ ขอบคุณครับ", "expect": "THANKS", "meaning": "ชมและขอบคุณ"},
+      {"input": "ชื่อผมคือเมฆ", "expect": "REPEATED", "meaning": "ย้ำชื่อเดิมด้วยรูปประโยคอื่น"}
+    ]
+  },
+  {
+    "title": "5. ขอความช่วยเหลือ",
+    "turns": [
+      {"input": "ช่วยด้วย", "expect": "HELP", "meaning": "ขอความช่วยเหลือ"},
+      {"input": "ช่วยหน่อยได้ไหมครับ", "expect": "HELP", "meaning": "ขอความช่วยเหลือ"},
+      {"input": "มีเรื่องอยากให้ช่วยค่ะ", "expect": "HELP", "meaning": "ขอความช่วยเหลือ"},
+      {"input": "ไม่ต้องช่วยครับ", "expect": "UNKNOWN", "meaning": "ปฏิเสธ ต้องไม่เป็น HELP"},
+      {"input": "ช่วยบอกสูตรต้มยำหน่อย", "expect": "UNKNOWN", "meaning": "คำขอนอกขอบเขต"}
+    ]
+  },
+  {
+    "title": "6. คุยเล่น (Intent ที่ยังไม่มี: ควรเป็น UNKNOWN ตาม Taxonomy ปัจจุบัน)",
+    "turns": [
+      {"input": "ดีคับ", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "กินยัง", "expect": "UNKNOWN", "meaning": "ถามว่ากินข้าวหรือยัง (Small talk)"},
+      {"input": "ทำไรอยู่", "expect": "UNKNOWN", "meaning": "ถามว่ากำลังทำอะไร (Small talk)"},
+      {"input": "สบายดีไหม", "expect": "UNKNOWN", "meaning": "ถามสารทุกข์ (Small talk)"},
+      {"input": "แล้วล่ะ", "expect": "UNKNOWN", "meaning": "ถามต่อจากบริบท"}
+    ]
+  },
+  {
+    "title": "7. กันพลาด (ต้องไม่ถูกจับเป็น Intent)",
+    "turns": [
+      {"input": "เขาบอกว่าสวัสดีคร้าบ", "expect": "UNKNOWN", "meaning": "เล่าคำพูดของคนอื่น"},
+      {"input": "ไม่ได้ขอบคุณค่ะ", "expect": "UNKNOWN", "meaning": "ปฏิเสธ"},
+      {"input": "กรุณาทักทายเพื่อนให้หน่อย", "expect": "UNKNOWN", "meaning": "ผู้รับคนอื่น"},
+      {"input": "คำว่าสวัสดีภาษาอังกฤษคืออะไร", "expect": "UNKNOWN", "meaning": "ถามเกี่ยวกับคำ ไม่ได้ทักทาย"}
+    ]
+  },
+  {
+    "title": "8. ถามเรื่องหลอกลวง (ยังทำไม่ได้ ต้องตอบตามจริง)",
+    "turns": [
+      {"input": "ตรวจจับมิจฉาชีพได้ไหม", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถตรวจการหลอกลวง"},
+      {"input": "บัญชีของคุณถูกระงับ กรุณากดลิงก์เพื่อยืนยันตัวตน", "expect": "UNKNOWN", "meaning": "ข้อความหลอกลวงสมมติ ระบบยังวิเคราะห์ไม่ได้"},
+      {"input": "ขอบคุณนะครับ", "expect": "THANKS", "meaning": "ขอบคุณ"},
+      {"input": "แล้วเจอกันครับ", "expect": "FAREWELL", "meaning": "บอกลา"}
+    ]
+  }
+]

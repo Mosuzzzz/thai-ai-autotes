@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "engine": {
+    "version": "0.1",
+    "source_sha256": "95e78bf8af83ee20487e8a1817b7651c195156a0d34821d287fc5ed1a3f51d8c",
+    "commit": null
+  },
+  "turns": [
+    {
+      "raw_input": "ชื่อฉันอะไรนะคะ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ถามชื่อก่อนเคยบอก",
+      "user_comment": "[AI-generated] expected=UNKNOWN_NAME actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ชื่อแก้วกัลยาค่ะ จำซ้ำอีกที",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ย้ำชื่อเดิม",
+      "user_comment": "[AI-generated] expected=REPEATED actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ไม่ต้องจำชื่อฉันแล้วนะ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ขอถอนชื่อจากความจำ",
+      "user_comment": "[AI-generated] expected=WITHDRAWAL_UNSUPPORTED actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ยังจำได้ไหมว่าฉันชื่ออะไร",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ถามชื่อหลังขอถอนชื่อ",
+      "user_comment": "[AI-generated] expected=RECALLED actual=UNKNOWN note=ambiguous"
+    }
+  ],
+  "consent": true
+}

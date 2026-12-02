@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "engine": {
+    "version": "0.1",
+    "source_sha256": "95e78bf8af83ee20487e8a1817b7651c195156a0d34821d287fc5ed1a3f51d8c",
+    "commit": null
+  },
+  "turns": [
+    {
+      "raw_input": "สหวัดดีคะะ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ทักทายสะกดผิดและลากเสียง",
+      "user_comment": "[AI-generated] expected=GREETING actual=UNKNOWN note=ambiguous"
+    },
+    {
+      "raw_input": "หนูชื่อลูกแก้วค่ะ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "บอกชื่อตัวเอง",
+      "user_comment": "[AI-generated] expected=SET actual=UNKNOWN"
+    },
+    {
+      "raw_input": "พี่สาวหนูชื่อลูกแก้วเหมือนกาน แต่หนูชื่อใบเตย",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "แก้/แยกชื่อของตนจากชื่อคนอื่น",
+      "user_comment": "[AI-generated] expected=CORRECTED actual=UNKNOWN note=ambiguous"
+    },
+    {
+      "raw_input": "หนูชื่อใบเตยถูกไหมคะ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ยืนยันชื่อปัจจุบัน",
+      "user_comment": "[AI-generated] expected=CONFIRMED_MATCH actual=UNKNOWN"
+    },
+    {
+      "raw_input": "แต๊งกิ้วนะคะ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "ขอบคุณแบบทับศัพท์",
+      "user_comment": "[AI-generated] expected=THANKS actual=UNKNOWN note=ambiguous"
+    }
+  ],
+  "consent": true
+}

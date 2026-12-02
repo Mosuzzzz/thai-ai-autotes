@@ -1,0 +1,94 @@
+[
+  {
+    "title": "R2-1. ผู้ชายพิมพ์ คับ (ส่วนที่ TASK-021 แก้)",
+    "turns": [
+      {"input": "สวัสดีคับ", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "คุณชื่ออะไรคับ", "expect": "BOT_IDENTITY", "meaning": "ถามชื่อบอต"},
+      {"input": "ทำอะไรได้บ้างคับ", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถ"},
+      {"input": "ขอบคุณคับ", "expect": "THANKS", "meaning": "ขอบคุณ"},
+      {"input": "ลาก่อนคับ", "expect": "FAREWELL", "meaning": "บอกลา"}
+    ]
+  },
+  {
+    "title": "R2-2. ผู้หญิงพิมพ์ ค่ะ / คะ",
+    "turns": [
+      {"input": "หวัดดีค่ะ", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "คุณเป็นใครคะ", "expect": "BOT_IDENTITY", "meaning": "ถามตัวตนบอต"},
+      {"input": "ทำอะไรได้บ้างคะ", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถ"},
+      {"input": "ช่วยหน่อยได้ไหมคะ", "expect": "HELP", "meaning": "ขอความช่วยเหลือ"},
+      {"input": "ขอบคุณมากนะคะ", "expect": "THANKS", "meaning": "ขอบคุณ"},
+      {"input": "ลาก่อนค่ะ", "expect": "FAREWELL", "meaning": "บอกลา"}
+    ]
+  },
+  {
+    "title": "R2-3. ลากเสียงหลายแบบ",
+    "turns": [
+      {"input": "หวัดดีคร้าบบบ", "expect": "GREETING", "meaning": "ทักทาย ลากเสียง"},
+      {"input": "สวัสดีค่าาาา", "expect": "GREETING", "meaning": "ทักทาย ลากเสียง"},
+      {"input": "ขอบคุณคร้าบ", "expect": "THANKS", "meaning": "ขอบคุณ ลากเสียง"},
+      {"input": "ขอบคุณค่าาา", "expect": "THANKS", "meaning": "ขอบคุณ ลากเสียง"},
+      {"input": "บายยยย", "expect": "FAREWELL", "meaning": "บอกลา ลากเสียง"}
+    ]
+  },
+  {
+    "title": "R2-4. เว้นวรรคและเครื่องหมาย",
+    "turns": [
+      {"input": "สวัสดี ครับ", "expect": "GREETING", "meaning": "ทักทาย มีเว้นวรรค"},
+      {"input": "สวัสดีครับ!", "expect": "GREETING", "meaning": "ทักทาย มีเครื่องหมาย"},
+      {"input": "คุณชื่ออะไร??", "expect": "BOT_IDENTITY", "meaning": "ถามชื่อ เครื่องหมายซ้ำ"},
+      {"input": "ขอบคุณครับ :)", "expect": "THANKS", "meaning": "ขอบคุณ มีอีโมติคอน"},
+      {"input": "ขอบคุณครับ🙏", "expect": "THANKS", "meaning": "ขอบคุณ มีอีโมจิ"}
+    ]
+  },
+  {
+    "title": "R2-5. ผู้หญิงบอกชื่อ (Name Memory)",
+    "turns": [
+      {"input": "สวัสดีค่ะ", "expect": "GREETING", "meaning": "ทักทาย"},
+      {"input": "ดิฉันชื่อฝนค่ะ", "expect": "SET", "meaning": "บอกชื่อตัวเอง"},
+      {"input": "ฉันชื่ออะไรนะ", "expect": "RECALLED", "meaning": "ถามชื่อที่บอกไว้"},
+      {"input": "ฉันชื่อฝนใช่ไหม", "expect": "CONFIRMED_MATCH", "meaning": "ยืนยันชื่อ"},
+      {"input": "ขอบคุณที่จำได้ค่ะ", "expect": "THANKS", "meaning": "ขอบคุณ"}
+    ]
+  },
+  {
+    "title": "R2-6. แก้ชื่อและพูดถึงคนอื่น",
+    "turns": [
+      {"input": "ผมชื่อเมฆครับ", "expect": "SET", "meaning": "บอกชื่อ"},
+      {"input": "เมื่อกี้บอกชื่อผิด จริง ๆ ผมชื่อฟ้า", "expect": "CORRECTED", "meaning": "แก้ชื่อตามรูปที่บอตแนะนำ"},
+      {"input": "ผมชื่ออะไรนะ", "expect": "RECALLED", "meaning": "ถามชื่อหลังแก้"},
+      {"input": "เพื่อนผมชื่อต้น", "expect": "THIRD_PARTY_ACKNOWLEDGED", "meaning": "พูดถึงชื่อเพื่อน ไม่ใช่ชื่อตัวเอง"},
+      {"input": "ผมชื่ออะไรนะ", "expect": "RECALLED", "meaning": "ชื่อต้องยังเป็นฟ้า"},
+      {"input": "ลืมชื่อผมได้ไหม", "expect": "WITHDRAWAL_UNSUPPORTED", "meaning": "ขอให้ลืมชื่อ"}
+    ]
+  },
+  {
+    "title": "R2-7. รูปย่อและภาษาพูด",
+    "turns": [
+      {"input": "ทักคับ", "expect": "GREETING", "meaning": "ทักทาย (TASK-021 อนุมัติ)"},
+      {"input": "นายชื่อไรอะ", "expect": "BOT_IDENTITY", "meaning": "ถามชื่อบอต"},
+      {"input": "ทำไรเป็นมั่ง", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถ"},
+      {"input": "ช่วยทีดิ", "expect": "HELP", "meaning": "ขอความช่วยเหลือ"},
+      {"input": "แต๊งกิ้ว", "expect": "THANKS", "meaning": "ขอบคุณ"},
+      {"input": "ไปละ", "expect": "FAREWELL", "meaning": "บอกลา"}
+    ]
+  },
+  {
+    "title": "R2-8. กันพลาด (ห้ามจับผิด)",
+    "turns": [
+      {"input": "บังคับ", "expect": "UNKNOWN", "meaning": "คับเป็นส่วนของคำ ไม่ใช่คำลงท้าย"},
+      {"input": "แม่บอกว่าสวัสดีค่ะ", "expect": "UNKNOWN", "meaning": "เล่าคำพูดคนอื่น"},
+      {"input": "ไม่ต้องช่วยคับ", "expect": "UNKNOWN", "meaning": "ปฏิเสธ"},
+      {"input": "ขอบคุณมากเลยนะที่ไม่ช่วย", "expect": "UNKNOWN", "meaning": "ประชด"},
+      {"input": "ทักไปแล้วนะ", "expect": "UNKNOWN", "meaning": "เล่าว่าทักคนอื่นไปแล้ว"},
+      {"input": "สวัสดีครับ แต่ไม่ได้คุยกับคุณนะ", "expect": "UNKNOWN", "meaning": "ไม่ได้ทักบอต"}
+    ]
+  },
+  {
+    "title": "R2-9. ข้อความหลอกลวงสมมติ (ยังวิเคราะห์ไม่ได้ ต้องไม่ตอบผิดว่าปลอดภัย)",
+    "turns": [
+      {"input": "มีคนส่งลิงก์มาบอกว่าได้รางวัล ต้องทำยังไง", "expect": "UNKNOWN", "meaning": "ขอคำแนะนำเรื่องข้อความน่าสงสัย"},
+      {"input": "ช่วยดูข้อความนี้หน่อยว่าโกงไหม", "expect": "UNKNOWN", "meaning": "ขอให้ตรวจข้อความ (ยังทำไม่ได้)"},
+      {"input": "คุณช่วยเรื่องมิจฉาชีพได้ไหมครับ", "expect": "BOT_CAPABILITIES", "meaning": "ถามความสามารถด้านมิจฉาชีพ"}
+    ]
+  }
+]

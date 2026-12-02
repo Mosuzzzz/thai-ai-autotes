@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "engine": {
+    "version": "0.1",
+    "source_sha256": "95e78bf8af83ee20487e8a1817b7651c195156a0d34821d287fc5ed1a3f51d8c",
+    "commit": null
+  },
+  "turns": [
+    {
+      "raw_input": "ทักทายยย",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "GREETING",
+      "user_comment": "[AI-generated autochat seed=2] persona=ชายพิมพ์เร็ว noise=elongate particle=(none) actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ชื่อไร",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "BOT_IDENTITY",
+      "user_comment": "[AI-generated autochat seed=2] persona=ชายพิมพ์เร็ว noise=none particle=(none) actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ช่วยอะไรได้บ้างคับ😄",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "BOT_CAPABILITIES",
+      "user_comment": "[AI-generated autochat seed=2] persona=ชายพิมพ์เร็ว noise=emoji particle=คับ actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ขอบใจ ค้าบ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "THANKS",
+      "user_comment": "[AI-generated autochat seed=2] persona=ชายพิมพ์เร็ว noise=space_before_particle particle=ค้าบ actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ไปก่อน คับ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "FAREWELL",
+      "user_comment": "[AI-generated autochat seed=2] persona=ชายพิมพ์เร็ว noise=space_before_particle particle=คับ actual=UNKNOWN"
+    }
+  ],
+  "consent": true
+}

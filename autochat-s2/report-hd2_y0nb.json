@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "engine": {
+    "version": "0.1",
+    "source_sha256": "95e78bf8af83ee20487e8a1817b7651c195156a0d34821d287fc5ed1a3f51d8c",
+    "commit": null
+  },
+  "turns": [
+    {
+      "raw_input": "คุณเป็นใครอะ??",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "BOT_IDENTITY",
+      "user_comment": "[AI-generated autochat seed=2] persona=วัยรุ่น noise=double_q particle=อะ actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ช่วยอะไรได้บ้างอะ",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "BOT_CAPABILITIES",
+      "user_comment": "[AI-generated autochat seed=2] persona=วัยรุ่น noise=none particle=อะ actual=UNKNOWN"
+    },
+    {
+      "raw_input": "ขอบคุณจ้า",
+      "actual_intent": "UNKNOWN",
+      "actual_response": "ผมยังตอบเรื่องนี้ไม่ได้ครับ ลองถามอีกแบบหรือเล่าเพิ่มเติมได้ไหมครับ?",
+      "rule_id": null,
+      "feedback_category": "incorrect",
+      "user_intended_meaning": "THANKS",
+      "user_comment": "[AI-generated autochat seed=2] persona=วัยรุ่น noise=none particle=จ้า actual=UNKNOWN"
+    }
+  ],
+  "consent": true
+}
